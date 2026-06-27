@@ -5,7 +5,7 @@ Proyek ini bertujuan untuk mengklasifikasikan citra MRI otak ke dalam dua katego
 ## 📌 Gambaran Umum
 Kanker otak merupakan penyakit yang krusial untuk dideteksi sedini mungkin. Proyek ini mendemonstrasikan alur kerja *machine learning* mulai dari pemrosesan data, standarisasi, pelatihan model, hingga evaluasi mendalam menggunakan metrik klasifikasi medis.
 
-## 📊 Dataset
+## 📊 Dataset link: https://drive.google.com/drive/folders/1VtZDBv0PDHLIkpaQGVgT7w6jLxk3924f?usp=sharing
 Dataset yang digunakan berisi fitur-fitur yang diekstraksi dari citra MRI otak, meliputi:
 - **Fitur Statistik**: Mean, Variance, Standard Deviation, Skewness, Kurtosis.
 - **Fitur Tekstur (GLCM)**: Entropy, Contrast, Energy (ASM), Homogeneity, Dissimilarity, Correlation, Coarseness.
